@@ -1,0 +1,15 @@
+{
+  "name": "hasla",
+  "version": "1.0.0",
+  "description": "Generator i Zarządca Haseł - Zadanie 11",
+  "main": "hasla.js",
+  "scripts": {
+    "start": "node hasla.js"
+  },
+  "keywords": ["hasla", "generator", "menedzer", "bezpieczenstwo"],
+  "author": "PawelMaciuszonek2",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
